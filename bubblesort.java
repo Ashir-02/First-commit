@@ -17,7 +17,7 @@ public class bubblesort {
         BubbleSort(arr);
         System.out.println("Printing the array");
         for(int value: arr){
-            System.out.println(value  );
+            System.out.print(value + " "  );
 
         }
 
