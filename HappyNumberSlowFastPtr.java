@@ -12,7 +12,7 @@ public class HappyNumberSlowFastPtr {
             sum=sum+(d*d);
             n=n/10;
         }
-        return sum;
+        return sum; 
     }
     static boolean IsHappy(int n){
         int slow=n;
